@@ -1,9 +1,9 @@
 {
   "schema_version": "visa-processing-typed-manifest-2.1",
-  "generated_at_utc": "2026-12-03 20:55 UTC",
-  "latest_date": "2026-12-04",
-  "snapshot_sha256": "f8c0c64da5612bc89a23b9c253e6843cd9df11841a6554be0040e516602636d0",
-  "total_dates_archived": 226,
+  "generated_at_utc": "2026-12-04 20:55 UTC",
+  "latest_date": "2026-12-05",
+  "snapshot_sha256": "8fa9d5be20cacdbca8d5e7e0b5895b3a673f89eb69123e7141a764191accdd7d",
+  "total_dates_archived": 227,
   "latest_stream_count": 74,
   "official_cohort_end_dates": [
     "31 October 2026"
@@ -12,7 +12,7 @@
     "27 November 2026"
   ],
   "release_forecast": {
-    "status": "just_released",
+    "status": "scheduled",
     "current_cohort_end_iso": "2026-10-31",
     "current_official_updated_iso": "2026-11-27",
     "next_cohort_end_iso": "2026-11-30",
@@ -28,8 +28,8 @@
       36,
       36
     ],
-    "badge_ko": "신규 월간 통계 반영 완료 · 차기(2026년 11월 마감분) 예상: 12.27~01.05",
-    "badge_en": "Freshly updated · Next (Nov 2026 cohort) est. Dec 27–Jan 05"
+    "badge_ko": "다음 공식 발표 예상: 12.27~01.05 (2026년 11월 마감분)",
+    "badge_en": "Next DHA Release Est.: Dec 27–Jan 05 (Nov 2026 cohort)"
   },
   "parent_queue_guide": {
     "as_at_date": "31 August 2026",
@@ -118,7 +118,7 @@
       },
       "regime": {
         "code": "stable",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": -30,
         "delta_p90_days": 0,
         "label_ko": "보합 · 안정 유지 국면",
@@ -158,7 +158,7 @@
       },
       "regime": {
         "code": "stable",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 0,
         "delta_p90_days": 122,
         "label_ko": "보합 · 안정 유지 국면",
@@ -198,7 +198,7 @@
       },
       "regime": {
         "code": "slowing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 182,
         "delta_p90_days": 305,
         "label_ko": "전반적 병목·지연 확대 국면",
@@ -238,7 +238,7 @@
       },
       "regime": {
         "code": "stable",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": -152,
         "delta_p90_days": -122,
         "label_ko": "보합 · 안정 유지 국면",
@@ -278,7 +278,7 @@
       },
       "regime": {
         "code": "stable",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 30,
         "delta_p90_days": 31,
         "label_ko": "보합 · 안정 유지 국면",
@@ -318,7 +318,7 @@
       },
       "regime": {
         "code": "stable",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 0,
         "delta_p90_days": -24,
         "label_ko": "보합 · 안정 유지 국면",
@@ -358,7 +358,7 @@
       },
       "regime": {
         "code": "clearing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": -26,
         "delta_p90_days": -9,
         "label_ko": "전반적 심사 단축(해소) 국면",
@@ -398,7 +398,7 @@
       },
       "regime": {
         "code": "slowing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 288,
         "delta_p90_days": 122,
         "label_ko": "전반적 병목·지연 확대 국면",
@@ -447,7 +447,7 @@
       },
       "regime": {
         "code": "slowing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 243,
         "delta_p90_days": 91,
         "label_ko": "전반적 병목·지연 확대 국면",
@@ -496,7 +496,7 @@
       },
       "regime": {
         "code": "slowing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 182,
         "delta_p90_days": 91,
         "label_ko": "전반적 병목·지연 확대 국면",
@@ -545,7 +545,7 @@
       },
       "regime": {
         "code": "slowing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 152,
         "delta_p90_days": 122,
         "label_ko": "전반적 병목·지연 확대 국면",
@@ -585,7 +585,7 @@
       },
       "regime": {
         "code": "backlog_flush_tail",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 152,
         "delta_p90_days": 335,
         "label_ko": "장기적체 일괄해소 · 90% 꼬리 확대",
@@ -625,7 +625,7 @@
       },
       "regime": {
         "code": "backlog_flush_tail",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": -31,
         "delta_p90_days": 121,
         "label_ko": "장기적체 일괄해소 · 90% 꼬리 확대",
@@ -674,7 +674,7 @@
       },
       "regime": {
         "code": "clearing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": -91,
         "delta_p90_days": 30,
         "label_ko": "전반적 심사 단축(해소) 국면",
@@ -723,7 +723,7 @@
       },
       "regime": {
         "code": "stable",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 0,
         "delta_p90_days": -153,
         "label_ko": "보합 · 안정 유지 국면",
@@ -772,7 +772,7 @@
       },
       "regime": {
         "code": "slowing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 274,
         "delta_p90_days": 60,
         "label_ko": "전반적 병목·지연 확대 국면",
@@ -812,7 +812,7 @@
       },
       "regime": {
         "code": "slowing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 91,
         "delta_p90_days": 183,
         "label_ko": "전반적 병목·지연 확대 국면",
@@ -861,7 +861,7 @@
       },
       "regime": {
         "code": "stable",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 2,
         "delta_p90_days": 2,
         "label_ko": "보합 · 안정 유지 국면",
@@ -901,7 +901,7 @@
       },
       "regime": {
         "code": "clearing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": -41,
         "delta_p90_days": 9,
         "label_ko": "전반적 심사 단축(해소) 국면",
@@ -941,7 +941,7 @@
       },
       "regime": {
         "code": "clearing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": -30,
         "delta_p90_days": 0,
         "label_ko": "전반적 심사 단축(해소) 국면",
@@ -981,7 +981,7 @@
       },
       "regime": {
         "code": "stable",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 2,
         "delta_p90_days": -29,
         "label_ko": "보합 · 안정 유지 국면",
@@ -1021,7 +1021,7 @@
       },
       "regime": {
         "code": "clearing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": -17,
         "delta_p90_days": -31,
         "label_ko": "전반적 심사 단축(해소) 국면",
@@ -1061,7 +1061,7 @@
       },
       "regime": {
         "code": "stable",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 3,
         "delta_p90_days": 3,
         "label_ko": "보합 · 안정 유지 국면",
@@ -1101,7 +1101,7 @@
       },
       "regime": {
         "code": "slowing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 60,
         "delta_p90_days": 61,
         "label_ko": "전반적 병목·지연 확대 국면",
@@ -1141,7 +1141,7 @@
       },
       "regime": {
         "code": "stable",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": -2,
         "delta_p90_days": 4,
         "label_ko": "보합 · 안정 유지 국면",
@@ -1181,7 +1181,7 @@
       },
       "regime": {
         "code": "stable",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 1,
         "delta_p90_days": -102,
         "label_ko": "보합 · 안정 유지 국면",
@@ -1221,7 +1221,7 @@
       },
       "regime": {
         "code": "stable",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 5,
         "delta_p90_days": 13,
         "label_ko": "보합 · 안정 유지 국면",
@@ -1261,7 +1261,7 @@
       },
       "regime": {
         "code": "slowing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 30,
         "delta_p90_days": -305,
         "label_ko": "전반적 병목·지연 확대 국면",
@@ -1301,7 +1301,7 @@
       },
       "regime": {
         "code": "slowing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 104,
         "delta_p90_days": -61,
         "label_ko": "전반적 병목·지연 확대 국면",
@@ -1341,7 +1341,7 @@
       },
       "regime": {
         "code": "stable",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": -32,
         "delta_p90_days": 35,
         "label_ko": "보합 · 안정 유지 국면",
@@ -1381,7 +1381,7 @@
       },
       "regime": {
         "code": "stable",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 0,
         "delta_p90_days": 15,
         "label_ko": "보합 · 안정 유지 국면",
@@ -1421,7 +1421,7 @@
       },
       "regime": {
         "code": "stable",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": -10,
         "delta_p90_days": 25,
         "label_ko": "보합 · 안정 유지 국면",
@@ -1461,7 +1461,7 @@
       },
       "regime": {
         "code": "slowing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 75,
         "delta_p90_days": 8,
         "label_ko": "전반적 병목·지연 확대 국면",
@@ -1501,7 +1501,7 @@
       },
       "regime": {
         "code": "stable",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 61,
         "delta_p90_days": 122,
         "label_ko": "보합 · 안정 유지 국면",
@@ -1541,7 +1541,7 @@
       },
       "regime": {
         "code": "slowing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 74,
         "delta_p90_days": 61,
         "label_ko": "전반적 병목·지연 확대 국면",
@@ -1581,7 +1581,7 @@
       },
       "regime": {
         "code": "slowing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 45,
         "delta_p90_days": 0,
         "label_ko": "전반적 병목·지연 확대 국면",
@@ -1621,7 +1621,7 @@
       },
       "regime": {
         "code": "stable",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 0,
         "delta_p90_days": 30,
         "label_ko": "보합 · 안정 유지 국면",
@@ -1670,7 +1670,7 @@
       },
       "regime": {
         "code": "slowing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 92,
         "delta_p90_days": 31,
         "label_ko": "전반적 병목·지연 확대 국면",
@@ -1725,7 +1725,7 @@
       },
       "regime": {
         "code": "clearing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": -57,
         "delta_p90_days": -31,
         "label_ko": "전반적 심사 단축(해소) 국면",
@@ -1774,7 +1774,7 @@
       },
       "regime": {
         "code": "slowing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 51,
         "delta_p90_days": 23,
         "label_ko": "전반적 병목·지연 확대 국면",
@@ -1823,7 +1823,7 @@
       },
       "regime": {
         "code": "clearing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": -41,
         "delta_p90_days": -103,
         "label_ko": "전반적 심사 단축(해소) 국면",
@@ -1872,7 +1872,7 @@
       },
       "regime": {
         "code": "slowing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 14,
         "delta_p90_days": 39,
         "label_ko": "전반적 병목·지연 확대 국면",
@@ -1923,7 +1923,7 @@
       },
       "regime": {
         "code": "stable",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 6,
         "delta_p90_days": -30,
         "label_ko": "보합 · 안정 유지 국면",
@@ -1974,7 +1974,7 @@
       },
       "regime": {
         "code": "slowing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 44,
         "delta_p90_days": -700,
         "label_ko": "전반적 병목·지연 확대 국면",
@@ -2023,7 +2023,7 @@
       },
       "regime": {
         "code": "clearing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": -213,
         "delta_p90_days": -213,
         "label_ko": "전반적 심사 단축(해소) 국면",
@@ -2072,7 +2072,7 @@
       },
       "regime": {
         "code": "stable",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 0,
         "delta_p90_days": 30,
         "label_ko": "보합 · 안정 유지 국면",
@@ -2121,7 +2121,7 @@
       },
       "regime": {
         "code": "slowing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 91,
         "delta_p90_days": 122,
         "label_ko": "전반적 병목·지연 확대 국면",
@@ -2170,7 +2170,7 @@
       },
       "regime": {
         "code": "stable",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 3,
         "delta_p90_days": 34,
         "label_ko": "보합 · 안정 유지 국면",
@@ -2221,7 +2221,7 @@
       },
       "regime": {
         "code": "stable",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": -5,
         "delta_p90_days": 30,
         "label_ko": "보합 · 안정 유지 국면",
@@ -2272,7 +2272,7 @@
       },
       "regime": {
         "code": "stable",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 5,
         "delta_p90_days": -4,
         "label_ko": "보합 · 안정 유지 국면",
@@ -2323,7 +2323,7 @@
       },
       "regime": {
         "code": "clearing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": -16,
         "delta_p90_days": -41,
         "label_ko": "전반적 심사 단축(해소) 국면",
@@ -2374,7 +2374,7 @@
       },
       "regime": {
         "code": "stable",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 11,
         "delta_p90_days": -92,
         "label_ko": "보합 · 안정 유지 국면",
@@ -2425,7 +2425,7 @@
       },
       "regime": {
         "code": "backlog_flush_tail",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": -17,
         "delta_p90_days": 129,
         "label_ko": "장기적체 일괄해소 · 90% 꼬리 확대",
@@ -2482,7 +2482,7 @@
       },
       "regime": {
         "code": "slowing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 122,
         "delta_p90_days": 61,
         "label_ko": "전반적 병목·지연 확대 국면",
@@ -2539,7 +2539,7 @@
       },
       "regime": {
         "code": "backlog_flush_tail",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": -16,
         "delta_p90_days": 61,
         "label_ko": "장기적체 일괄해소 · 90% 꼬리 확대",
@@ -2579,7 +2579,7 @@
       },
       "regime": {
         "code": "stable",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 2,
         "delta_p90_days": 9,
         "label_ko": "보합 · 안정 유지 국면",
@@ -2619,7 +2619,7 @@
       },
       "regime": {
         "code": "stable",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": -12,
         "delta_p90_days": 31,
         "label_ko": "보합 · 안정 유지 국면",
@@ -2659,7 +2659,7 @@
       },
       "regime": {
         "code": "stable",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 6,
         "delta_p90_days": -1,
         "label_ko": "보합 · 안정 유지 국면",
@@ -2699,7 +2699,7 @@
       },
       "regime": {
         "code": "stable",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 0,
         "delta_p90_days": 0,
         "label_ko": "보합 · 안정 유지 국면",
@@ -2739,7 +2739,7 @@
       },
       "regime": {
         "code": "slowing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 22,
         "delta_p90_days": 45,
         "label_ko": "전반적 병목·지연 확대 국면",
@@ -2779,7 +2779,7 @@
       },
       "regime": {
         "code": "stable",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 0,
         "delta_p90_days": 0,
         "label_ko": "보합 · 안정 유지 국면",
@@ -2819,7 +2819,7 @@
       },
       "regime": {
         "code": "stable",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 0,
         "delta_p90_days": -2,
         "label_ko": "보합 · 안정 유지 국면",
@@ -2865,7 +2865,7 @@
       },
       "regime": {
         "code": "clearing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": -122,
         "delta_p90_days": 61,
         "label_ko": "전반적 심사 단축(해소) 국면",
@@ -2905,7 +2905,7 @@
       },
       "regime": {
         "code": "stable",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": -61,
         "delta_p90_days": 91,
         "label_ko": "보합 · 안정 유지 국면",
@@ -2945,7 +2945,7 @@
       },
       "regime": {
         "code": "slowing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 91,
         "delta_p90_days": -91,
         "label_ko": "전반적 병목·지연 확대 국면",
@@ -2994,7 +2994,7 @@
       },
       "regime": {
         "code": "slowing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 152,
         "delta_p90_days": 0,
         "label_ko": "전반적 병목·지연 확대 국면",
@@ -3034,7 +3034,7 @@
       },
       "regime": {
         "code": "clearing",
-        "span_days": 65,
+        "span_days": 66,
         "delta_p50_days": -108,
         "delta_p90_days": -91,
         "label_ko": "전반적 심사 단축(해소) 국면",
@@ -3074,7 +3074,7 @@
       },
       "regime": {
         "code": "clearing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": -30,
         "delta_p90_days": -61,
         "label_ko": "전반적 심사 단축(해소) 국면",
@@ -3123,7 +3123,7 @@
       },
       "regime": {
         "code": "stable",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 0,
         "delta_p90_days": -91,
         "label_ko": "보합 · 안정 유지 국면",
@@ -3172,7 +3172,7 @@
       },
       "regime": {
         "code": "slowing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 121,
         "delta_p90_days": -304,
         "label_ko": "전반적 병목·지연 확대 국면",
@@ -3218,7 +3218,7 @@
       },
       "regime": {
         "code": "slowing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 121,
         "delta_p90_days": 152,
         "label_ko": "전반적 병목·지연 확대 국면",
@@ -3258,7 +3258,7 @@
       },
       "regime": {
         "code": "stable",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 0,
         "delta_p90_days": 31,
         "label_ko": "보합 · 안정 유지 국면",
@@ -3298,7 +3298,7 @@
       },
       "regime": {
         "code": "slowing",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 61,
         "delta_p90_days": 121,
         "label_ko": "전반적 병목·지연 확대 국면",
@@ -3338,7 +3338,7 @@
       },
       "regime": {
         "code": "stable",
-        "span_days": 247,
+        "span_days": 248,
         "delta_p50_days": 0,
         "delta_p90_days": 0,
         "label_ko": "보합 · 안정 유지 국면",
